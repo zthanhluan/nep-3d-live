@@ -7,12 +7,12 @@
     <link rel="icon" href="./assets/mark-_QnJVshR.svg" />
     <meta name="robots" content="noindex,follow" />
     <title>Nếp 3D V3 · Thiết kế nội thất</title>
-    <script type="module" crossorigin src="./assets/studio-CU7H9zAk.js"></script>
+    <script type="module" crossorigin src="./assets/studio-B-6Ka2nu.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
     <link rel="modulepreload" crossorigin href="./assets/three.module-fM1FdMlq.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-BabDPGqQ.js">
     <link rel="stylesheet" crossorigin href="./assets/preload-helper-Cj-OC9Ah.css">
-    <link rel="stylesheet" crossorigin href="./assets/studio-DXFhS0JR.css">
+    <link rel="stylesheet" crossorigin href="./assets/studio-DmhY4a9l.css">
   </head>
   <body>
     <header>
@@ -22,6 +22,7 @@
       <button id="project" data-act="rename"></button>
       <span id="saved"></span>
       <div class="spacer"></div>
+      <a class="studio-pro-link" data-pro-online-only href="./pro.html" aria-label="Nếp 3D Pro">Pro</a>
       <a class="floor-entry" href="./floor.html" aria-label="Mặt bằng tầng" title="Mặt bằng tầng"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M11 3v7m0 4v7M3 12h8m4 4h6"/></svg><span>Mặt bằng tầng</span></a>
       <div class="history"></div>
       <div id="actions"></div>
@@ -43,6 +44,22 @@
       </section>
     </main>
     <dialog></dialog>
+    <dialog id="pro-unlock" aria-labelledby="pro-unlock-title" aria-describedby="pro-unlock-description">
+      <div class="pro-unlock-top"><b>NẾP 3D PRO</b><button type="button" data-pro-close aria-label="Đóng">Đóng</button></div>
+      <h2 id="pro-unlock-title">Mẫu Pro</h2>
+      <p id="pro-unlock-description"></p>
+      <form autocomplete="off">
+        <label for="pro-code">Mã mở khóa</label>
+        <input id="pro-code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"
+          maxlength="70" aria-describedby="pro-unlock-status" />
+        <button class="primary" type="submit">Mở khóa mẫu</button>
+        <p id="pro-unlock-status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="pro-unlock-links">
+        <a data-pro-contact href="mailto:vuthanhluandt02@gmail.com">Yêu cầu mở khóa</a>
+        <a data-pro-online-only href="./pro.html">Xem trang Pro</a>
+      </div>
+    </dialog>
     <input id="file" hidden type="file" accept=".json,application/json" />
   </body>
 </html>
