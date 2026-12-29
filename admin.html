@@ -6,11 +6,11 @@
     <meta name="robots" content="noindex,nofollow" />
     <link rel="icon" href="./assets/mark-_QnJVshR.svg" />
     <title>Quản trị Pro · Nếp 3D</title>
-    <script type="module" crossorigin src="./assets/admin-BCV-_Psf.js"></script>
+    <script type="module" crossorigin src="./assets/admin-BCXKZw8O.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
-    <link rel="modulepreload" crossorigin href="./assets/pro-catalog-BMDv5PwB.js">
+    <link rel="modulepreload" crossorigin href="./assets/pro-catalog-Buf-9wnw.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-    <link rel="modulepreload" crossorigin href="./assets/account-CGgHEBlS.js">
+    <link rel="modulepreload" crossorigin href="./assets/account-BbOoZHwJ.js">
     <link rel="stylesheet" crossorigin href="./assets/account-CGLgOZXB.css">
     <link rel="stylesheet" crossorigin href="./assets/admin-_54iKIDy.css">
   </head>
@@ -45,7 +45,7 @@
         <div id="people"></div>
         <button id="more" hidden>Xem thêm</button>
         <div class="bar">
-          <h2>Kho thiết kế</h2>
+          <h2>Kho thiết kế <small id="room-count"></small></h2>
           <button id="backup" type="button">Sao lưu mẫu Pro</button>
           <label class="upload"
             >Nhập mẫu JSON<input type="file" multiple id="upload" accept=".json,application/json"
@@ -55,6 +55,7 @@
           Chọn một hoặc nhiều tệp đúng tên bên dưới. Mỗi lượt mở thành công trên Studio được tính một lần, số
           liệu mang tính tham khảo.
         </p>
+        <label><input type="checkbox" id="create-only" checked> Chỉ thêm mẫu mới, giữ nguyên mẫu đã đăng</label>
         <p role="status" id="result"></p>
         <div id="library"></div>
       </section>
