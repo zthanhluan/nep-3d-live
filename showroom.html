@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173c34" />
+    <title>Nếp 3D · Phòng trưng bày nội thất</title>
+    <link rel="icon" href="./assets/mark-_QnJVshR.svg" />
+    <script type="module" crossorigin src="./assets/showroom-D2XdKq9e.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.core-aH11SGo7.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="./assets/project-yIKp0A5E.js">
+    <link rel="modulepreload" crossorigin href="./assets/surfaces-C2V4hqdI.js">
+    <link rel="modulepreload" crossorigin href="./assets/models-CJVxpvqq.js">
+    <link rel="modulepreload" crossorigin href="./assets/room-render-DPXIEEWq.js">
+    <link rel="modulepreload" crossorigin href="./assets/lighting-CYtRv05z.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-Dv_9t40V.js">
+    <link rel="stylesheet" crossorigin href="./assets/showroom-cMxtEZt7.css">
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='40'%20viewBox='0%200%2040%2040'%20fill='none'%3e%3crect%20width='40'%20height='40'%20rx='12'%20fill='%2310634e'/%3e%3cpath%20d='M8%2027V14l12-7%2012%207v13l-12%207-12-7Zm0-13%2012%207%2012-7M20%2021v13M14%2017.5v-7M26%2017.5v13'%20stroke='%23f4ffef'%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke-width='2.1'/%3e%3c/svg%3e" alt="" width="34" height="34" />Nếp 3D</a>
+      <span class="crumb">Phòng trưng bày</span>
+      <a class="back" aria-label="Bộ sưu tập Pro" href="./pro.html#chi-tiet"
+        ><i data-icon="back"></i> Bộ sưu tập Pro</a
+      >
+      <button id="save"><i data-icon="save"></i> Lưu ảnh</button>
+    </header>
+    <main>
+      <section class="stage" aria-label="Mô hình nội thất 3D">
+        <div class="modes" role="group" aria-label="Phiên bản">
+          <button data-mode="free">Free</button>
+          <button data-mode="split"><i data-icon="split"></i>So sánh</button>
+          <button data-mode="pro"><i data-icon="spark"></i>Pro</button>
+        </div>
+        <div id="view">
+          <canvas
+            aria-label="Kéo để xoay, dùng hai ngón để phóng to. Có thể dùng các phím mũi tên và dấu cộng, trừ."
+            tabindex="0"
+          ></canvas>
+          <img id="poster" hidden alt="" />
+          <div id="divider" hidden>
+            <span class="line"><i data-icon="drag"></i></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Tỷ lệ hiển thị Free" />
+          </div>
+        </div>
+        <div id="tools">
+          <button id="spin" title="Tự xoay" aria-label="Tự xoay" aria-pressed="false">
+            <i data-icon="spin"></i>
+          </button>
+          <button id="less" title="Thu nhỏ" aria-label="Thu nhỏ"><i data-icon="less"></i></button>
+          <button id="more" title="Phóng to" aria-label="Phóng to"><i data-icon="more"></i></button>
+          <button id="reset" title="Góc nhìn ban đầu" aria-label="Góc nhìn ban đầu">
+            <i data-icon="reset"></i>
+          </button>
+        </div>
+        <div class="lights" role="group" aria-label="Ánh sáng">
+          <button id="day" title="Ban ngày" aria-label="Ban ngày" aria-pressed="true">
+            <i data-icon="day"></i>
+          </button>
+          <button id="night" title="Buổi tối" aria-label="Buổi tối" aria-pressed="false">
+            <i data-icon="night"></i>
+          </button>
+        </div>
+        <p class="tip">Kéo để xoay · Cuộn để thu phóng</p>
+      </section>
+      <section class="info" aria-labelledby="name">
+        <div class="meta"><span id="category"></span><span id="index"></span></div>
+        <h1 id="name" aria-live="polite"></h1>
+        <p id="note"></p>
+        <div class="size" aria-label="Kích thước">
+          <div>Rộng<strong id="w"></strong></div>
+          <div>Sâu<strong id="d"></strong></div>
+          <div>Cao<strong id="h"></strong></div>
+        </div>
+        <div class="finish">
+          <h2>Bảng màu Pro</h2>
+          <div id="colors" role="group" aria-label="Chọn bảng màu Pro"></div>
+          <p id="palette" aria-live="polite"></p>
+        </div>
+        <button id="open-salon"><i data-icon="room"></i>Thử ánh sáng trong phòng</button>
+      </section>
+      <section class="library" aria-label="Thư viện nội thất">
+        <div class="toolbar">
+          <h2>Nội thất <small></small></h2>
+          <select aria-label="Lọc theo không gian"></select>
+          <button id="prev" aria-label="Món trước"><i data-icon="prev"></i></button>
+          <button id="next" aria-label="Món tiếp theo"><i data-icon="next"></i></button>
+        </div>
+        <div id="shelf"></div>
+      </section>
+    </main>
+    <dialog id="salon" aria-labelledby="salon-title">
+      <div class="salon-top">
+        <div>
+          <small>Nếp 3D Pro</small>
+          <h2 id="salon-title">Phòng khách Ánh Ngọc</h2>
+        </div>
+        <button data-download aria-label="Lưu ảnh phòng khách" title="Lưu ảnh">
+          <i data-icon="save"></i>
+        </button>
+        <button data-dismiss aria-label="Đóng phòng khách" title="Đóng"><i data-icon="close"></i></button>
+      </div>
+      <div class="salon-frame">
+        <canvas aria-label="Phòng khách mẫu"></canvas>
+        <span role="status"></span>
+      </div>
+      <div class="salon-settings">
+        <div class="salon-light" role="group" aria-label="Kiểu ánh sáng"></div>
+        <div class="salon-pose" role="group" aria-label="Góc quan sát"></div>
+      </div>
+      <div class="salon-bottom">
+        <label
+          >Góc nhìn
+          <input type="range" aria-label="Dịch máy ảnh sang trái hoặc phải" min="-100" max="100" value="0"
+        /></label>
+        <label><input type="checkbox" checked />Chi tiết</label>
+      </div>
+    </dialog>
+  </body>
+</html>
