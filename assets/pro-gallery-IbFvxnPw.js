@@ -1,0 +1,8 @@
+import{t as e}from"./pro-photos-DCDbQaaN.js";import{t}from"./pro-catalog-Buf-9wnw.js";var n=document.createElement(`dialog`);n.className=`pro-viewer`,n.setAttribute(`aria-labelledby`,`pro-photo-title`),n.innerHTML=`
+  <div><strong id="pro-photo-title"></strong><button autofocus aria-label="Đóng ảnh">×</button></div>
+  <img alt="">
+  <div class="pro-pager">
+    <button aria-label="Ảnh trước">←</button>
+    <span class="pro-tabs" role="group" aria-label="Chọn phối cảnh"></span><span class="sr" aria-live="polite"></span>
+    <button aria-label="Ảnh sau">→</button>
+  </div>`;var[r,i,a]=n.querySelectorAll(`button`),o=n.querySelector(`img`),s=n.querySelector(`.pro-pager`),c=s.querySelector(`.pro-tabs`),l=[],u=0;function d(e){u=(e+l.length)%l.length;let[t,n,r]=l[u];for(let[e,t]of Array.from(c.children).entries())t.setAttribute(`aria-pressed`,String(e===u));o.alt=n,o.src=t,s.querySelector(`.sr`).textContent=r+` · `+(u+1)+` / `+l.length}r.onclick=()=>n.close(),i.onclick=()=>d(u-1),a.onclick=()=>d(u+1),n.onclick=e=>{e.target===n&&n.close()},n.onkeydown=e=>{e.key===`ArrowLeft`&&d(u-1),e.key===`ArrowRight`&&d(u+1)};for(let r of document.querySelectorAll(`[data-pro-gallery]`))r.onclick=i=>{if(!n.showModal||i.metaKey||i.ctrlKey||i.shiftKey||i.altKey)return;let a=t.find(e=>e.slug===r.dataset.proGallery);a&&(i.preventDefault(),l=e(a),c.replaceChildren(...l.map(([,,e],t)=>{let n=document.createElement(`button`);return n.textContent=e,n.onclick=()=>d(t),n})),n.querySelector(`strong`).textContent=a.title,s.hidden=l.length===1,d(l.findIndex(([e])=>e===r.getAttribute(`href`))),n.isConnected||document.body.append(n),n.showModal())};
