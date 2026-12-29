@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="./assets/mark-_QnJVshR.svg" />
+    <title>Quản trị Pro · Nếp 3D</title>
+    <script type="module" crossorigin src="./assets/admin-DR2rjE5N.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-CLLuAA4I.js">
+    <link rel="modulepreload" crossorigin href="./assets/pro-catalog-ZciNQV6l.js">
+    <link rel="modulepreload" crossorigin href="./assets/account-th6KdWHX.js">
+    <link rel="stylesheet" crossorigin href="./assets/account-CGLgOZXB.css">
+    <link rel="stylesheet" crossorigin href="./assets/admin-_54iKIDy.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='40'%20viewBox='0%200%2040%2040'%20fill='none'%3e%3crect%20width='40'%20height='40'%20rx='12'%20fill='%2310634e'/%3e%3cpath%20d='M8%2027V14l12-7%2012%207v13l-12%207-12-7Zm0-13%2012%207%2012-7M20%2021v13M14%2017.5v-7M26%2017.5v13'%20stroke='%23f4ffef'%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke-width='2.1'/%3e%3c/svg%3e" alt="" width="36" height="36" />Nếp 3D</a>
+        <a href="./pro.html">Bộ sưu tập Pro ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <p class="kicker">NẾP 3D / QUẢN TRỊ</p>
+      <h1>Quản lý thành viên</h1>
+      <section class="nep-member account-strip" data-account aria-label="Tài khoản"></section>
+      <p role="status" id="notice"></p>
+      <section id="dashboard" hidden>
+        <div class="metrics">
+          <div><span>Chờ duyệt</span><b id="waiting">—</b></div>
+          <div><span>Đang dùng Pro</span><b id="paid">—</b></div>
+          <div><span>Thành viên</span><b id="total">—</b></div>
+        </div>
+        <div class="bar">
+          <h2>Thành viên</h2>
+          <input id="search" type="search" placeholder="Tìm email hoặc UID" aria-label="Tìm email hoặc UID" />
+          <select id="filter" aria-label="Lọc thành viên">
+            <option value="all">Tất cả trạng thái</option>
+            <option value="waiting">Chờ duyệt</option>
+            <option value="paid">Đang dùng Pro</option>
+            <option value="other">Chưa có Pro</option>
+          </select>
+        </div>
+        <div id="people"></div>
+        <button id="more" hidden>Xem thêm</button>
+        <div class="bar">
+          <h2>Kho thiết kế</h2>
+          <label class="upload"
+            >Nhập mẫu JSON<input type="file" multiple id="upload" accept=".json,application/json"
+          /></label>
+        </div>
+        <p>
+          Chọn một hoặc nhiều tệp đúng tên bên dưới. Mỗi lượt mở thành công trên Studio được tính một lần, số
+          liệu mang tính tham khảo.
+        </p>
+        <p role="status" id="result"></p>
+        <div id="library"></div>
+      </section>
+    </main>
+    <dialog id="review" aria-labelledby="review-title">
+      <form>
+        <h2 id="review-title">Duyệt quyền Pro</h2>
+        <strong id="identity"></strong>
+        <p id="previous"></p>
+        <label
+          >Thời hạn
+          <select id="period">
+            <option value="30">Thêm 30 ngày</option>
+            <option value="90">Thêm 90 ngày</option>
+            <option value="365">Thêm 365 ngày</option>
+            <option value="0">Vĩnh viễn</option>
+            <option value="keep">Giữ hạn hiện tại</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Phạm vi</legend>
+          <label><input id="full" type="checkbox" /> Toàn bộ mẫu, kể cả mẫu mới</label>
+          <div id="selection"></div>
+        </fieldset>
+        <p id="decision-note" role="status"></p>
+        <div class="buttons">
+          <button type="button" id="cancel">Hủy</button>
+          <button type="button" id="deny" class="danger">Từ chối</button>
+          <button type="button" id="revoke" class="danger">Thu hồi</button>
+          <button class="primary" id="approve" type="submit">Cấp Pro</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

@@ -7,14 +7,13 @@
     <link rel="icon" href="./assets/mark-_QnJVshR.svg" />
     <meta name="robots" content="noindex,follow" />
     <title>Nếp 3D V3 · Thiết kế nội thất</title>
-    <script type="module" crossorigin src="./assets/studio-DOR6gyGs.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BonPLR5H.js">
-    <link rel="modulepreload" crossorigin href="./assets/pro-contact-DdNEa_Fz.js">
-    <link rel="modulepreload" crossorigin href="./assets/three.module-D8v8A3hR.js">
-    <link rel="modulepreload" crossorigin href="./assets/lighting-BQkkDPR-.js">
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
-    <link rel="stylesheet" crossorigin href="./assets/pro-contact-D6QcAXbe.css">
-    <link rel="stylesheet" crossorigin href="./assets/studio-CLsekSto.css">
+    <script type="module" crossorigin src="./assets/studio-B78DKIB6.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-CLLuAA4I.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.core-D-s5VMld.js">
+    <link rel="modulepreload" crossorigin href="./assets/project-BK75N0mw.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-B0xFsKzi.js">
+    <link rel="modulepreload" crossorigin href="./assets/lighting-Cbchjixa.js">
+    <link rel="stylesheet" crossorigin href="./assets/studio-MgIpb2cz.css">
     <link rel="stylesheet" crossorigin href="./assets/700-Cj-OC9Ah.css">
   </head>
   <body>
@@ -47,21 +46,13 @@
       </section>
     </main>
     <dialog></dialog>
-    <dialog id="pro-unlock" aria-labelledby="pro-unlock-title" aria-describedby="pro-unlock-description">
-      <div class="pro-unlock-top"><b>NẾP 3D PRO</b><button type="button" data-pro-close aria-label="Đóng">Đóng</button></div>
-      <h2 id="pro-unlock-title">Mẫu Pro</h2>
-      <p id="pro-unlock-description"></p>
-      <form autocomplete="off">
-        <label for="pro-code">Mã mở khóa</label>
-        <input id="pro-code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"
-          maxlength="70" aria-describedby="pro-unlock-status" />
-        <button class="primary" type="submit">Mở khóa mẫu</button>
-        <p id="pro-unlock-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="pro-unlock-links">
-        <a data-pro-contact href="./pro.html#lien-he-mo-khoa">Yêu cầu mở khóa</a>
-        <a data-pro-online-only href="./pro.html">Xem trang Pro</a>
-      </div>
+    <dialog id="pro-entry" aria-labelledby="pro-title">
+      <form method="dialog"><b>NẾP 3D PRO</b><button type="submit">Đóng</button></form>
+      <h2 id="pro-title">Mẫu Pro</h2>
+      <div class="nep-member" data-account></div>
+      <p role="status" data-room-status>Đang kết nối…</p>
+      <button class="primary" data-open-room hidden>Mở bản riêng</button>
+      <a href="./pro.html#tai-khoan">Xem bộ sưu tập Pro</a>
     </dialog>
     <input id="file" hidden type="file" accept=".json,application/json" />
   </body>
