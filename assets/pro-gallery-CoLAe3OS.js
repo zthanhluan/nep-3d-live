@@ -1,4 +1,4 @@
-import{t as e}from"./pro-catalog-ZciNQV6l.js";var t=document.createElement(`dialog`);t.className=`pro-viewer`,t.setAttribute(`aria-labelledby`,`pro-photo-title`),t.innerHTML=`
+import{t as e}from"./pro-catalog-0fZE14KN.js";var t=document.createElement(`dialog`);t.className=`pro-viewer`,t.setAttribute(`aria-labelledby`,`pro-photo-title`),t.innerHTML=`
   <div><strong id="pro-photo-title"></strong><button autofocus aria-label="Đóng ảnh">×</button></div>
   <img alt="">
   <div class="pro-pager">
