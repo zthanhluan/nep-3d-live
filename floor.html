@@ -8,9 +8,10 @@
     <meta name="description" content="Vẽ mặt bằng tầng nhiều phòng và khám phá mẫu nhà có nội thất, thêm tầng, chọn kiểu mái và thiết kế sân vườn với Nếp 3D.">
     <link rel="icon" href="./assets/mark-_QnJVshR.svg">
     <title>Mặt bằng tầng và nhà mẫu · Nếp 3D</title>
-    <script type="module" crossorigin src="./assets/floor-xWNkyQrn.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/interface-BMWsWhRu.js">
-    <link rel="modulepreload" crossorigin href="./assets/700-DbqNCt28.js">
+    <script type="module" crossorigin src="./assets/floor-CG5YFDq_.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/interface-vMF_dyC7.js">
+    <link rel="modulepreload" crossorigin href="./assets/floor-plan-DCBTqErT.js">
+    <link rel="modulepreload" crossorigin href="./assets/700-DxqFK-_P.js">
     <link rel="stylesheet" crossorigin href="./assets/interface-DdyI0ned.css">
     <link rel="stylesheet" crossorigin href="./assets/700-DlacLR1a.css">
     <link rel="stylesheet" crossorigin href="./assets/floor-Daj3vBrs.css">
@@ -34,7 +35,7 @@
       <aside class="project-panel card" aria-label="Các phòng trên tầng">
         <div class="panel-head"><span class="kicker">01 · MẶT BẰNG</span><h2>Không gian</h2></div>
         <div id="project-stats"></div>
-        <button type="button" data-action="openHouse" class="house-launch subtle"><b>✦ Bộ sưu tập nhà mẫu</b><small>11 nhà · 1–4 tầng · Nội thất & vườn</small></button>
+        <button type="button" data-action="openHouse" class="house-launch subtle"><b>✦ Bộ sưu tập nhà mẫu</b><small>11 nhà miễn phí · 10 nhà Pro · 1–4 tầng</small></button>
         <button type="button" data-action="resumeHouse" class="auto-launch subtle">Tiếp tục sửa nhà →</button>
         <button type="button" data-action="generate" class="auto-launch subtle"><span aria-hidden="true">✦</span> Gợi ý bố trí</button>
         <div class="room-heading"><h3>Các phòng</h3><button type="button" data-action="addRoom" class="subtle">+ Thêm</button></div>
@@ -65,5 +66,15 @@
     <dialog id="floor-dialog"></dialog>
     <input id="floor-file" type="file" hidden accept=".json,application/json">
     <div id="toast" role="status" aria-live="polite" hidden></div>
+    <dialog id="pro-entry" aria-labelledby="house-pro-title">
+      <form method="dialog"><b>NẾP 3D PRO</b><button type="submit">Đóng</button></form>
+      <h2 id="house-pro-title"></h2>
+      <img style="width:100%;border-radius:12px;aspect-ratio:1.6;object-fit:cover" alt="">
+      <p data-house-info></p>
+      <div class="nep-member" data-account></div>
+      <p role="status" data-room-status></p>
+      <button type="button" class="primary" data-open-room hidden>Mở bản riêng</button>
+      <a href="./pro.html#nha-pro">Xem bộ sưu tập Pro</a>
+    </dialog>
   </body>
 </html>
