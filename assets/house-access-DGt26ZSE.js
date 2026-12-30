@@ -1,1 +1,0 @@
-import{o as e}from"./house-plan-C5xI3Z5F.js";import{t}from"./pro-houses-DogFa_gj.js";function n(n,r){let i=t.find(e=>e.slug===r);if(!i)throw Error(`Không tìm thấy nhà Pro.`);let a=e(n);if(a.templateId!==i.slug||a.name!==i.title||a.levels.length!==i.levels||a.levels.some(e=>!e.items.length))throw Error(`Sai mẫu nhà Pro.`);return a}export{n as readProHouse};
